@@ -33,3 +33,14 @@ misiones-desarrollo/
 │   └── indicadores.md
 └── decisiones/
     └── 0001-prioridades-iniciales.md
+
+git clone URL_DEL_REPOSITORIO
+cd misiones-desarrollo
+git switch -c propuesta/conectividad-rural
+
+# Editar los archivos de docs/
+
+git add docs/
+git commit -m "Documenta propuesta de conectividad rural"
+git push -u origin propuesta/conectividad-rural
+
