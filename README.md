@@ -24,3 +24,12 @@ Evaluaría el plan con indicadores públicos: disponibilidad y calidad de conect
 
 La regla central sería: **cada proyecto tiene una persona responsable, presupuesto, fecha, indicador y mecanismo de revisión pública**. Eso permite sostener políticas útiles más allá de un cambio de gestión y evita que la agenda se convierta en una colección de aplicaciones sin continuidad.# Gobernanza-provincia-misiones
 Es un sistema descentralizado que sirva para brindar mayor seguridad y transparencia a los ciudadanos de la provincia de misiones 
+
+misiones-desarrollo/
+├── README.md
+├── docs/
+│   ├── esquema.mmd
+│   ├── hoja-de-ruta.md
+│   └── indicadores.md
+└── decisiones/
+    └── 0001-prioridades-iniciales.md
